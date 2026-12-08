@@ -1,0 +1,96 @@
+[
+  {
+    "exercise_name": "grocery-shopping",
+    "started_at": 1796586891.625173,
+    "completed_at": 1796586894.760719,
+    "comments": [
+      "There are no new grocery list items added to the shopping list.",
+      "There are no grocery list items removed from the shopping list."
+    ],
+    "status": "Incomplete"
+  },
+  {
+    "exercise_name": "grocery-shopping",
+    "started_at": 1796587030.007596,
+    "completed_at": 1796587031.737473,
+    "comments": [
+      "Great work! You have successfully used `git add` and `git commit` to modify the shopping list! Keep it up!"
+    ],
+    "status": "Completed"
+  },
+  {
+    "exercise_name": "log-and-order",
+    "started_at": 1796736385.786357,
+    "completed_at": 1796736392.071868,
+    "comments": [
+      "Answer for What is the SHA of the commit HEAD points to? You can use the full length SHA or the short SHA (i.e. first 7 characters of the SHA) did not match any of the accepted answers."
+    ],
+    "status": "Incomplete"
+  },
+  {
+    "exercise_name": "log-and-order",
+    "started_at": 1796736498.613685,
+    "completed_at": 1796736504.556284,
+    "comments": [
+      "Answer for What is the SHA of the commit HEAD points to? You can use the full length SHA or the short SHA (i.e. first 7 characters of the SHA) did not match any of the accepted answers."
+    ],
+    "status": "Incomplete"
+  },
+  {
+    "exercise_name": "log-and-order",
+    "started_at": 1796736558.456972,
+    "completed_at": 1796736562.094486,
+    "comments": [],
+    "status": "Completed"
+  },
+  {
+    "exercise_name": "stage-fright",
+    "started_at": 1796586040.681711,
+    "completed_at": 1796586043.813441,
+    "comments": [
+      "Did not add joe.txt",
+      "Did not add jim.txt"
+    ],
+    "status": "Incomplete"
+  },
+  {
+    "exercise_name": "stage-fright",
+    "started_at": 1796587578.174856,
+    "completed_at": 1796587581.198491,
+    "comments": [
+      "Did not add jim.txt",
+      "Did not add alice.txt",
+      "Did not add bob.txt",
+      "Did not add joe.txt",
+      "Did not add carrey.txt"
+    ],
+    "status": "Incomplete"
+  },
+  {
+    "exercise_name": "under-control",
+    "started_at": 1796591429.403371,
+    "completed_at": 1796591431.553781,
+    "comments": [
+      "Exercise is not a Git repository"
+    ],
+    "status": "Error"
+  },
+  {
+    "exercise_name": "under-control",
+    "started_at": 1796592015.566577,
+    "completed_at": 1796592017.124258,
+    "comments": [
+      "You successfully used git init to initialize this folder as a Git repository!"
+    ],
+    "status": "Completed"
+  },
+  {
+    "exercise_name": "remote-control",
+    "started_at": 1796748138.190477,
+    "completed_at": 1796748148.752224,
+    "comments": [
+      "Great work setting up a public remote repository!"
+    ],
+    "status": "Completed"
+  }
+]
