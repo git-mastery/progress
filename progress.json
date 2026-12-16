@@ -115,5 +115,14 @@
       "list index out of range"
     ],
     "status": "Error"
+  },
+  {
+    "exercise_name": "link-me",
+    "started_at": 1797408342.300932,
+    "completed_at": 1797408344.930096,
+    "comments": [
+      "Great work with using git remote to add an upstream remote!"
+    ],
+    "status": "Completed"
   }
 ]
