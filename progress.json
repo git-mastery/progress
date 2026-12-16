@@ -106,5 +106,14 @@
       "Wrong 'upstream' remote URL"
     ],
     "status": "Incomplete"
+  },
+  {
+    "exercise_name": "link-me",
+    "started_at": 1797408185.840839,
+    "completed_at": 1797408193.634601,
+    "comments": [
+      "list index out of range"
+    ],
+    "status": "Error"
   }
 ]
