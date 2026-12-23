@@ -52,5 +52,12 @@
       "Invalid answers format: missing question(s) or answer(s) or both"
     ],
     "status": "Error"
+  },
+  {
+    "exercise_name": "log-and-order",
+    "started_at": 1798013756.246772,
+    "completed_at": 1798013757.636729,
+    "comments": [],
+    "status": "Completed"
   }
 ]
